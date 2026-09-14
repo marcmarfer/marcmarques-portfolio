@@ -1,8 +1,18 @@
 # Portafolio — Marc Marqués
 
-Sitio web personal construido con [Astro](https://astro.build) y
-[Tailwind CSS v4](https://tailwindcss.com). Diseño minimalista editorial, una sola
-página, con modo claro/oscuro conmutable.
+Sitio personal de [Marc Marqués](https://marcmarques.com), ingeniero de software
+full-stack en Barcelona. Una sola página, diseño editorial minimalista, construido
+con [Astro](https://astro.build) y [Tailwind CSS v4](https://tailwindcss.com).
+
+[marcmarques.com](https://marcmarques.com)
+
+## Qué incluye
+
+- Hero, sobre mí, carrusel de stack, listado de proyectos y contacto
+- Modo claro/oscuro (respeta el sistema y se guarda en `localStorage`)
+- Aparición al hacer scroll (`data-reveal`) y carrusel infinito del stack
+- `prefers-reduced-motion`: sin animaciones si el usuario lo pide
+- SEO básico: título, descripción, canonical y Open Graph
 
 ## Puesta en marcha
 
@@ -11,47 +21,56 @@ npm install
 npm run dev      # http://localhost:4321
 ```
 
-| Comando           | Acción                                    |
-| ----------------- | ----------------------------------------- |
-| `npm run dev`     | Servidor de desarrollo                     |
-| `npm run build`   | Build de producción en `dist/`            |
-| `npm run preview` | Sirve el build para revisarlo             |
-| `npm run check`   | Comprobación de tipos de Astro            |
+| Comando           | Acción                         |
+| ----------------- | ------------------------------ |
+| `npm run dev`     | Servidor de desarrollo         |
+| `npm run build`   | Build de producción en `dist/` |
+| `npm run preview` | Sirve el build para revisarlo  |
+| `npm run check`   | Comprobación de tipos de Astro |
 
 ## Cómo personalizar
 
-| Qué                                                   | Dónde                          |
-| ----------------------------------------------------- | ------------------------------ |
-| Nombre, rol, ciudad, frase del hero, email, redes      | `src/data/site.ts`             |
-| Proyectos (plantilla — sustituir por los reales)       | `src/data/proyectos.ts`        |
-| Tecnologías del carrusel                               | `src/data/stack.ts`            |
-| Iconos del carrusel                                    | `src/data/stackIcons.ts` (paths de simple-icons; regenerar con `gen-icons.mjs`) |
-| Texto de "Sobre mí"                                    | `src/components/Sobre.astro`   |
-| Colores del tema (claro y oscuro)                      | `src/styles/global.css` (`:root` y `:root.dark`) |
-| Favicon                                               | `public/favicon.svg`           |
-| Dominio (SEO / canonical)                              | `astro.config.mjs` → `site`    |
+| Qué                                              | Dónde                                              |
+| ------------------------------------------------ | -------------------------------------------------- |
+| Nombre, rol, ciudad, frase del hero, email, redes, disponibilidad | `src/data/site.ts`                      |
+| Texto de "Sobre mí"                              | `src/components/Sobre.astro`                       |
+| Foto del chip de "Sobre mí"                      | `public/avatar.webp`                               |
+| Proyectos                                        | `src/data/proyectos.ts`                            |
+| Tecnologías del carrusel                         | `src/data/stack.ts`                                |
+| Iconos del carrusel                              | `src/data/stackIcons.ts` (regenerar con `scripts/gen-icons.mjs`) |
+| Colores del tema (claro y oscuro)                | `src/styles/global.css` (`:root` y `:root.dark`)   |
+| Favicon                                          | `public/favicon.svg`                               |
+| Dominio (SEO / canonical)                        | `astro.config.mjs` → `site`                        |
 
 ### Notas
 
-- **Ciudad:** ahora mismo es `[Ciudad]` en `src/data/site.ts`. Se muestra en la
-  barra superior (junto al reloj) y en "Sobre mí".
 - **Frase del hero:** en `site.ts`, `claimMain` usa `{llaves}` para marcar la
   palabra que va en cursiva serif. Ej.: `código {limpio} y sostenible.`
+- **Disponibilidad:** `disponible: true` muestra el punto "Disponible para
+  nuevos proyectos" encima del hero.
 - **Proyectos:** cada entrada acepta `periodo`, `titulo`, `descripcion`, `tags[]`
   y `url` opcional. Si `url` está vacío, la fila se muestra sin enlace ni flecha.
+- **Avatar:** `Sobre.astro` espera `public/avatar.webp` (28×28, recorte circular).
 - Los iconos del stack son los oficiales de [simple-icons](https://simpleicons.org)
-  (licencia CC0), monocromos con `fill: currentColor`. Para añadir/quitar: edita el
-  mapa `map` de `gen-icons.mjs`, deja los `.svg` en una carpeta y ejecútalo.
+  (licencia CC0), monocromos con `fill: currentColor`. Para añadir o quitar una
+  tecnología: edítala en `src/data/stack.ts`, ajusta el mapa `slugToName` de
+  `scripts/gen-icons.mjs`, deja los `.svg` en una carpeta y ejecuta:
+
+  ```bash
+  node scripts/gen-icons.mjs [carpeta]   # por defecto: ./icons-src
+  ```
 
 ## Estructura
 
 ```
 src/
 ├── components/   Header · ThemeToggle · Hero · Sobre · Stack · Proyectos · Footer
-├── data/         site.ts · proyectos.ts · stack.ts
-├── layouts/      Base.astro (head, SEO, script de tema, reloj)
+├── data/         site.ts · proyectos.ts · stack.ts · stackIcons.ts
+├── layouts/      Base.astro (head, SEO, script de tema, reloj, reveal)
 ├── pages/        index.astro
-└── styles/       global.css (tokens, base, carrusel)
+└── styles/       global.css (tokens, tipografía, carrusel, reveal)
+scripts/
+└── gen-icons.mjs Genera stackIcons.ts a partir de SVGs de simple-icons
 ```
 
 ## Despliegue
