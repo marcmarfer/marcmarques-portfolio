@@ -12,6 +12,14 @@ export interface Proyecto {
 // PLANTILLA — sustituye por tus proyectos reales cuando los tengas.
 export const proyectos: Proyecto[] = [
   {
+    periodo: "2026",
+    titulo: "SetLift",
+    descripcion:
+      "App de gimnasio para planificar rutinas, apuntar series y ver tu progreso. Funciona sin cobertura y se sincroniza entre dispositivos.",
+    tags: ["Vue", "TypeScript", "Supabase", "PWA"],
+    url: "https://setlift.es",
+  },
+  {
     periodo: "2025",
     titulo: "Proyecto destacado",
     descripcion: "Una línea sobre qué resuelve el proyecto y cuál fue tu rol.",
