@@ -88,10 +88,13 @@
   .resalte {
     color: var(--ink);
     white-space: nowrap;
-    padding: 0.05em 0.2em;
-    margin: 0 -0.2em;
-    border-radius: 3px;
-    background-color: color-mix(in srgb, #f2cf3b 30%, transparent);
+    background-image: linear-gradient(
+      color-mix(in srgb, #f2cf3b 38%, transparent),
+      color-mix(in srgb, #f2cf3b 38%, transparent)
+    );
+    background-repeat: no-repeat;
+    background-size: 100% 0.42em;
+    background-position: 0 88%;
   }
 
   /* Etiqueta de sección */
