@@ -18,7 +18,7 @@ export const proyectos: Proyecto[] = [
     descripcion:
       "Sistema de gestión para un taller mecánico, en uso diario. Reúne en un solo sitio el trabajo de los mecánicos, las cuentas del negocio y la gestión de clientes y reparaciones, con un asistente de IA para consultar los datos.",
     detalle: [
-      "La página de inicio reúne de un vistazo caja, horas trabajadas, productividad y coches dentro, cada dato con su gráfica, quién está fichado en ese momento y avisos de lo urgente, como un coche listo sin recoger o un trabajo que se pasa de horas.",
+      "Muestra de un vistazo la caja, las horas trabajadas, la productividad y los coches dentro, cada dato con su gráfica, además de quién está fichado en ese momento y avisos de lo urgente, como un coche listo sin recoger o un trabajo que se pasa de horas.",
       "Los mecánicos fichan con un QR desde el móvil y cronometran cada reparación, lo que da las horas reales de cada trabajo. El panel lleva también la jornada del equipo y la caja con sus movimientos.",
       "Las estadísticas de caja, reparaciones, clientes, equipo y recambios se comparan con el periodo anterior. Un chatbot con IA responde a cualquier pregunta sobre el negocio con un mensaje, una tabla o un gráfico, y lee los tickets de gasto a partir de una foto.",
       "Gestiona además clientes, vehículos, órdenes de reparación y albaranes de recambios con su margen.",
