@@ -14,7 +14,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2024 – hoy",
     titulo: "NTC DMS",
     descripcion:
-      "Un taller mecánico real lo usa cada día para llevar todo el negocio. Gestiona clientes, vehículos, órdenes de reparación, albaranes de recambios con su margen y la caja, y los mecánicos fichan con un QR desde el móvil y cronometran cada coche. El dueño abre la página de inicio y ve el taller de un vistazo, con gráficas de caja, horas, productividad y coches dentro, avisos de lo urgente y estadísticas comparadas con el periodo anterior. Un asistente con IA responde a sus preguntas con tablas y gráficos, y rellena los gastos a partir de una foto del ticket.",
+      "Sistema de gestión de un taller mecánico, en uso diario. Lleva clientes, vehículos, órdenes de reparación, albaranes de recambios con su margen y la caja. Los mecánicos fichan con un QR desde el móvil y cronometran el tiempo de cada coche. La página de inicio resume el taller con gráficas de caja, horas, productividad y coches dentro, y avisa de lo urgente. Incluye estadísticas comparadas con el periodo anterior y un asistente con IA que responde preguntas con tablas y gráficos y rellena los gastos a partir de la foto del ticket.",
     tags: ["Laravel", "Vue", "Claude", "Docker"],
     url: "https://ntc-demo.marcmarques.com",
   },
@@ -22,7 +22,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Call center con IA en tiempo real",
     descripcion:
-      "Proyecto profesional. Un call center completo en el navegador: los agentes llaman y atienden desde la web, por teléfono y por WhatsApp, con una bandeja compartida. Las llamadas siguen flujos que se dibujan arrastrando cajas, con horarios, festivos, grupos, buzón y desvío a un bot. Durante la llamada, la IA transcribe en directo, detecta el ánimo del cliente y rellena la ficha; después audita la calidad según las reglas de cada campaña y puntúa al agente. Incluye campañas con guiones y encuestas creados con IA, y la gestión de operadores, grupos y vacaciones.",
+      "Proyecto profesional. Call center completo en el navegador. Los agentes atienden llamadas y WhatsApp desde la web, con una bandeja compartida. Los flujos de llamada se diseñan en un editor visual, con horarios, festivos, grupos, buzón y desvío a un bot. La IA transcribe cada llamada en directo, detecta el ánimo del cliente y rellena la ficha; después audita la calidad según las reglas de cada campaña y puntúa al agente. Incluye campañas con guiones y encuestas generados con IA y la gestión de operadores, grupos y vacaciones.",
     tags: ["React", "Node.js", "WebRTC", "OpenAI", "Deepgram"],
     url: "",
   },
@@ -30,7 +30,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Llamadas automáticas con agente de voz",
     descripcion:
-      "Proyecto profesional, en producción. Le das una lista de teléfonos y un agente de voz con IA hace las llamadas por ti. Subes los números desde un Excel, eliges la voz, el horario, cuántas llamadas van a la vez y los reintentos, y sigues la tanda en directo, con opción de pausarla. De cada llamada quedan la grabación, la transcripción y un resumen hecho por la IA. Los bots también atienden las llamadas que nadie coge y toman el recado.",
+      "Proyecto profesional, en producción. Lanza tandas de llamadas hechas por un agente de voz con IA. La lista de teléfonos se sube desde un Excel y se configuran la voz, el horario, las llamadas simultáneas y los reintentos. La tanda se sigue en directo y se puede pausar. Cada llamada guarda su grabación, su transcripción y un resumen hecho por la IA. Los bots también atienden las llamadas que nadie coge y toman el recado.",
     tags: ["React", "TypeScript", "Supabase", "Telnyx AI"],
     url: "",
   },
@@ -38,7 +38,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Consola de líneas telefónicas",
     descripcion:
-      "Proyecto profesional. El centro de control de la telefonía de la empresa: desde aquí se compran números de cualquier provincia, se configuran las líneas y los operadores, y se reparten entre las distintas aplicaciones. Tiene un editor visual para diseñar qué pasa cuando alguien llama, con mensajes grabados con el micrófono o creados a partir de texto, plantillas de WhatsApp con su revisión por Meta, y el coste de cada llamada y cada mensaje, por línea y por país.",
+      "Proyecto profesional. Panel de control de la telefonía de la empresa. Permite comprar números de cualquier provincia, configurar líneas y operadores y repartirlos entre las distintas aplicaciones. Incluye un editor visual para definir qué pasa en cada llamada, mensajes grabados con el micrófono o generados a partir de texto, plantillas de WhatsApp con su revisión por Meta y el coste de cada llamada y mensaje, por línea y por país.",
     tags: ["React", "TypeScript", "React Flow", "PWA"],
     url: "",
   },
@@ -46,7 +46,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Kurious",
     descripcion:
-      "De la lluvia de ideas al plan del viaje, todo en un mapa compartido con tu grupo. Cada persona propone ideas, desde un sitio en el mapa hasta un vídeo de TikTok o Instagram, y el grupo las vota: cada idea crece como una planta, de semilla a árbol, y la favorita se enciende. El viaje se organiza por etapas, la app sugiere qué ideas encajan en cada una por cercanía y todos ven los cambios al momento. Con fotos, invitaciones por enlace, perfiles y amigos, un globo en 3D con la ruta, y en español, portugués e inglés.",
+      "App para planificar viajes en grupo sobre un mapa compartido. Cada persona propone ideas, desde un sitio en el mapa hasta un vídeo de TikTok o Instagram, y el grupo las vota: cada idea crece como una planta según sus votos y la más votada se destaca. El viaje se divide en etapas y la app sugiere qué ideas encajan en cada una por cercanía. Los cambios se ven al momento. Incluye fotos, invitaciones por enlace, perfiles y amigos, un globo en 3D con la ruta y tres idiomas: español, portugués e inglés.",
     tags: ["Next.js", "Supabase", "MapLibre", "PWA"],
     url: "https://kurious.earth",
   },
@@ -54,7 +54,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "SetLift",
     descripcion:
-      "App de gimnasio pensada para usarla en mitad del entreno. Planificas tus rutinas, semanales o en rotación, y apuntas cada serie con un toque, con temporizador de descanso y una sugerencia de peso según cómo te fue la última vez. Funciona sin cobertura y se sincroniza entre dispositivos cuando vuelve la conexión. Guarda tu progreso por ejercicio, con récords y fuerza máxima estimada, y cubre también cardio, ejercicios por tiempo y semanas de descarga.",
+      "App para registrar entrenamientos de gimnasio. Permite planificar rutinas semanales o en rotación y apuntar cada serie con un toque, con temporizador de descanso y sugerencia de peso según la sesión anterior. Funciona sin conexión y se sincroniza entre dispositivos. Guarda el progreso por ejercicio, con récords y fuerza máxima estimada, y cubre también cardio, ejercicios por tiempo y semanas de descarga.",
     tags: ["Vue", "TypeScript", "Supabase", "PWA"],
     url: "https://setlift.es",
   },
