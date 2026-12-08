@@ -65,7 +65,7 @@ export const experiencia: Puesto[] = [
         alto: 1600,
         titulo: "Talent Arena · Barcelona",
         descripcion:
-          "El mismo día, en la charla de midudev, uno de mis referentes, con quien pudimos hablar un rato después.",
+          "El mismo día, en la charla de midudev, uno de mis referentes, con quien pudimos hablar personalmente después.",
         encuadre: "50% 54%",
       },
       {
