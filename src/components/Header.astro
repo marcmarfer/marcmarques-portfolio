@@ -1,6 +1,9 @@
 ---
 import ThemeToggle from "./ThemeToggle.astro";
 import { site } from "../data/site";
+import { idiomaDeUrl, idiomas, locale, nombreIdioma, rutaIdioma, ui } from "../i18n/ui";
+
+const idioma = idiomaDeUrl(Astro.url);
 ---
 
 <header
@@ -12,7 +15,7 @@ import { site } from "../data/site";
     <span
       class="hidden text-xs uppercase tracking-[0.12em] text-[var(--muted)] sm:inline"
     >
-      {site.ciudad} — <time id="clock">00:00</time>
+      {site.ciudad} — <time id="clock" data-locale={locale[idioma]}>00:00</time>
     </span>
 
     <a
@@ -23,13 +26,79 @@ import { site } from "../data/site";
     </a>
 
     <div class="col-start-3 flex items-center justify-end gap-1">
+      <details id="idiomas" class="relative">
+        <summary
+          aria-label={ui.cambiarIdioma[idioma]}
+          class="flex h-8 cursor-pointer list-none items-center gap-1 rounded-full px-2 text-[12px] uppercase tracking-[0.08em] text-[var(--muted)] transition-colors hover:text-[var(--ink)] [&::-webkit-details-marker]:hidden"
+        >
+          {idioma}
+          <svg
+            class="chevron transition-transform duration-200 motion-reduce:transition-none"
+            width="11"
+            height="11"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </summary>
+        <ul
+          class="absolute right-0 mt-2 min-w-[132px] rounded-xl border border-[var(--line)] bg-[var(--bg)] p-1.5 text-[14px] shadow-[0_8px_24px_-12px_rgba(0,0,0,0.25)]"
+        >
+          {
+            idiomas.map((i) => (
+              <li>
+                <a
+                  href={rutaIdioma(i)}
+                  hreflang={i}
+                  lang={i}
+                  aria-current={i === idioma ? "true" : undefined}
+                  class:list={[
+                    "block rounded-lg px-3 py-1.5 transition-colors hover:bg-[color-mix(in_srgb,var(--ink)_5%,transparent)]",
+                    i === idioma ? "text-[var(--ink)]" : "text-[var(--muted)]",
+                  ]}
+                >
+                  {nombreIdioma[i]}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </details>
       <ThemeToggle />
       <a
         href="#contacto"
-        class="rounded-full border border-[var(--line)] px-4 py-2 text-[13px] transition-colors hover:border-[var(--ink)]"
+        class="ml-1 whitespace-nowrap rounded-full border border-[var(--line)] px-4 py-2 text-[13px] transition-colors hover:border-[var(--ink)]"
       >
-        Hablemos
+        {ui.hablemos[idioma]}
       </a>
     </div>
   </div>
 </header>
+
+<style>
+  #idiomas[open] .chevron {
+    transform: rotate(180deg);
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const menu = document.getElementById("idiomas");
+    if (!menu) return;
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary")?.focus();
+      }
+    });
+  })();
+</script>

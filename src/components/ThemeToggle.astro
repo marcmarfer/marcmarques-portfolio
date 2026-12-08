@@ -1,11 +1,14 @@
 ---
+import { idiomaDeUrl, ui } from "../i18n/ui";
+
+const idioma = idiomaDeUrl(Astro.url);
 ---
 
 <button
   id="theme-toggle"
   type="button"
   class="grid h-8 w-8 place-items-center rounded-full text-[var(--muted)] transition-colors hover:text-[var(--ink)] [&_svg]:col-start-1 [&_svg]:row-start-1 [&_svg]:h-[18px] [&_svg]:w-[18px]"
-  aria-label="Cambiar tema"
+  aria-label={ui.cambiarTema[idioma]}
 >
   <!-- Sol: visible en claro -->
   <svg

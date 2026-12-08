@@ -1,15 +1,18 @@
 ---
 import "../styles/global.css";
 import { site } from "../data/site";
+import { idiomaDeUrl, idiomaPorDefecto, idiomas, locale, rutaIdioma, ui } from "../i18n/ui";
 
 interface Props {
   titulo?: string;
   descripcion?: string;
 }
 
+const idioma = idiomaDeUrl(Astro.url);
+
 const {
-  titulo = `${site.nombre} — ${site.rol}`,
-  descripcion = site.descripcion,
+  titulo = `${site.nombre} — ${site.rol[idioma]}`,
+  descripcion = site.descripcion[idioma],
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -17,12 +20,22 @@ const ogImage = new URL("/og.png", Astro.site);
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={idioma}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
+    {
+      idiomas.map((i) => (
+        <link rel="alternate" hreflang={i} href={new URL(rutaIdioma(i), Astro.site)} />
+      ))
+    }
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL(rutaIdioma(idiomaPorDefecto), Astro.site)}
+    />
 
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
@@ -31,12 +44,12 @@ const ogImage = new URL("/og.png", Astro.site);
     <meta property="og:title" content={titulo} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale" content={locale[idioma].replace("-", "_")} />
     <meta property="og:site_name" content={site.nombre} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${site.nombre} — ${site.rol}`} />
+    <meta property="og:image:alt" content={`${site.nombre} — ${site.rol[idioma]}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
 
@@ -68,7 +81,7 @@ const ogImage = new URL("/og.png", Astro.site);
       href="#contenido"
       class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:text-white"
     >
-      Saltar al contenido
+      {ui.saltar[idioma]}
     </a>
     <slot />
 
@@ -77,8 +90,9 @@ const ogImage = new URL("/og.png", Astro.site);
       (() => {
         const el = document.getElementById("clock");
         if (!el) return;
+        const lang = el.dataset.locale || "es-ES";
         const tick = () => {
-          el.textContent = new Date().toLocaleTimeString("es-ES", {
+          el.textContent = new Date().toLocaleTimeString(lang, {
             hour: "2-digit",
             minute: "2-digit",
           });

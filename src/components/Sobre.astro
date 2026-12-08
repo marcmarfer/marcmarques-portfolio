@@ -1,56 +1,91 @@
 ---
 import { site } from "../data/site";
+import { idiomaDeUrl, ui, type Idioma } from "../i18n/ui";
+
+const idioma = idiomaDeUrl(Astro.url);
+
+// [[texto]] se resalta.
+const textos: Record<
+  Idioma,
+  { soy: string; presentacion: string; parrafos: string[]; trayectoria: string }
+> = {
+  es: {
+    soy: "Soy",
+    presentacion: `, ingeniero de software full-stack con base en ${site.ciudad}.`,
+    parrafos: [
+      "Programo desde 2022 y llevo más de tres años dedicándome a ello profesionalmente. Hago [[el trabajo completo]]: entender el problema, diseñar la solución, construir el backend y la interfaz, y dejarlo funcionando en producción.",
+      "Me interesa el trabajo de ingeniería: analizar un problema y encontrar la solución más adecuada para cada caso. Cuido que el resultado sea un [[producto de calidad]]: rápido, bien diseñado y, sobre todo, claro de usar.",
+      "Soy metódico y versátil. Estoy en [[constante aprendizaje]] y me adapto con facilidad a las nuevas tecnologías. Construyo software escalable y bien hecho desde el principio, para que pueda crecer sin rehacer lo que ya funciona.",
+      "[[Integro IA]] en lo que construyo como una pieza más del producto, y es el área en la que quiero seguir especializándome.",
+    ],
+    trayectoria: "Trabajo en catalán, castellano e inglés. Mi trayectoria completa está en",
+  },
+  en: {
+    soy: "I'm",
+    presentacion: `, a full-stack software engineer based in ${site.ciudad}.`,
+    parrafos: [
+      "I've been programming since 2022 and working at it professionally for over three years. I do [[the whole job]]: understanding the problem, designing the solution, building the backend and the interface, and getting it running in production.",
+      "I enjoy the engineering side: analysing a problem and finding the right solution for each case. I make sure the result is a [[quality product]]: fast, well designed and, above all, clear to use.",
+      "I'm methodical and versatile. I'm [[always learning]] and adapt easily to new technologies. I build scalable, well-made software from the start, so it can grow without redoing what already works.",
+      "I [[integrate AI]] into what I build as one more part of the product, and it's the area I want to keep specialising in.",
+    ],
+    trayectoria: "I work in Catalan, Spanish and English. My full background is on",
+  },
+  ca: {
+    soy: "Soc",
+    presentacion: `, enginyer de programari full-stack a ${site.ciudad}.`,
+    parrafos: [
+      "Programo des del 2022 i fa més de tres anys que m'hi dedico professionalment. Faig [[la feina completa]]: entendre el problema, dissenyar la solució, construir el backend i la interfície, i deixar-ho funcionant en producció.",
+      "M'interessa la feina d'enginyeria: analitzar un problema i trobar la solució més adequada per a cada cas. Vetllo perquè el resultat sigui un [[producte de qualitat]]: ràpid, ben dissenyat i, sobretot, clar d'utilitzar.",
+      "Soc metòdic i versàtil. Estic en [[constant aprenentatge]] i m'adapto amb facilitat a les noves tecnologies. Construeixo programari escalable i ben fet des del principi, perquè pugui créixer sense refer el que ja funciona.",
+      "[[Integro IA]] en el que construeixo com una peça més del producte, i és l'àrea en què vull continuar especialitzant-me.",
+    ],
+    trayectoria: "Treballo en català, castellà i anglès. La meva trajectòria completa és a",
+  },
+};
+
+const t = textos[idioma];
+const trozos = (texto: string) => texto.split(/\[\[([^\]]+)\]\]/);
 ---
 
 <section id="sobre" class="scroll-mt-24 border-t border-[var(--line)] py-28 sm:py-32">
   <div class="mx-auto max-w-[660px] px-6 sm:px-10">
-    <p data-reveal class="eyebrow">Sobre mí</p>
+    <p data-reveal class="eyebrow">{ui.sobreMi[idioma]}</p>
 
     <p
       data-reveal="1"
       class="mt-6 text-[1.3rem] leading-[1.5] tracking-[-0.011em]"
     >
-      Soy <span
+      {t.soy} <span
         class="inline-flex items-center gap-2 rounded-full border border-[var(--line)] pr-3 align-middle"
       >
         <img
           src="/avatar.webp"
-          alt={`Foto de ${site.nombre}`}
+          alt={`${ui.fotoDe[idioma]} ${site.nombre}`}
           width="28"
           height="28"
           loading="lazy"
           decoding="async"
           class="h-7 w-7 rounded-full object-cover"
         />{site.nombre}</span
-      >, {site.rol.toLowerCase()} full-stack con base en {site.ciudad}.
+      >{t.presentacion}
     </p>
 
     <div
       data-reveal="2"
       class="mt-7 space-y-5 text-[1.125rem] leading-[1.62] text-[var(--ink-soft)]"
     >
+      {
+        t.parrafos.map((parrafo) => (
+          <p>
+            {trozos(parrafo).map((trozo, i) =>
+              i % 2 === 1 ? <span class="resalte">{trozo}</span> : trozo,
+            )}
+          </p>
+        ))
+      }
       <p>
-        Programo desde 2022 y llevo más de tres años dedicándome a ello
-        profesionalmente. Hago <span class="resalte">el trabajo completo</span>: entender el problema,
-        diseñar la solución, construir el backend y la interfaz, y dejarlo
-        funcionando en producción.
-      </p>
-      <p>
-        Me interesa el trabajo de ingeniería: analizar un problema y encontrar
-        la solución más adecuada para cada caso. Cuido que el resultado sea un
-        <span class="resalte">producto de calidad</span>: rápido, bien diseñado y, sobre todo, claro de usar.
-      </p>
-      <p>
-        Soy metódico y versátil. Estoy en <span class="resalte">constante aprendizaje</span> y me adapto con
-        facilidad a las nuevas tecnologías. Construyo software escalable y bien hecho desde el principio, para que
-        pueda crecer sin rehacer lo que ya funciona.
-      </p>
-      <p>
-        <span class="resalte">Integro IA</span> en lo que construyo como una pieza más del producto, y es el
-        área en la que quiero seguir especializándome.
-      </p>
-      <p>
-        Trabajo en catalán, castellano e inglés. Mi trayectoria completa está en{" "}
+        {t.trayectoria}{" "}
         <a
           class="link-u"
           href={site.redes.linkedin}

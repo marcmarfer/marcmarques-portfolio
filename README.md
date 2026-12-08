@@ -12,6 +12,7 @@ con [Astro](https://astro.build) y [Tailwind CSS v4](https://tailwindcss.com).
 - Modo claro/oscuro (respeta el sistema y se guarda en `localStorage`)
 - Aparición al hacer scroll (`data-reveal`) y carrusel infinito del stack
 - `prefers-reduced-motion`: sin animaciones si el usuario lo pide
+- Tres idiomas: español en `/`, inglés en `/en/` y catalán en `/ca/`, con selector en la cabecera y `hreflang`
 - SEO básico: título, descripción, canonical y Open Graph con imagen (`public/og.png`)
 
 ## Puesta en marcha
@@ -34,6 +35,7 @@ npm run dev      # http://localhost:4321
 | ------------------------------------------------ | -------------------------------------------------- |
 | Nombre, rol, ciudad, frase del hero, email, redes, disponibilidad | `src/data/site.ts`                      |
 | Texto de "Sobre mí"                              | `src/components/Sobre.astro`                       |
+| Textos fijos de la interfaz (títulos, botones)   | `src/i18n/ui.ts`                                   |
 | Foto del chip de "Sobre mí"                      | `public/avatar.webp`                               |
 | Proyectos                                        | `src/data/proyectos.ts`                            |
 | Experiencia                                      | `src/data/experiencia.ts`                          |
@@ -45,6 +47,10 @@ npm run dev      # http://localhost:4321
 
 ### Notas
 
+- **Idiomas:** todo texto visible va en los tres idiomas como `{ es, en, ca }` (tipo `T` de
+  `src/i18n/ui.ts`). Cada componente lee el idioma de la URL con `idiomaDeUrl(Astro.url)`. Las tres
+  páginas (`src/pages/index.astro`, `en/`, `ca/`) solo montan `src/components/Inicio.astro`.
+  En `periodo`, `{hoy}` se traduce (hoy, present, avui).
 - **Frase del hero:** en `site.ts`, `claimMain` usa `{llaves}` para marcar la
   palabra que va en cursiva serif. Ej.: `código {limpio} y sostenible.`
 - **Disponibilidad:** `disponible: true` muestra el punto "Disponible para
@@ -67,10 +73,11 @@ npm run dev      # http://localhost:4321
 
 ```
 src/
-├── components/   Header · ThemeToggle · Hero · Sobre · Experiencia · Proyectos · Stack · Footer
+├── components/   Inicio (la página entera) · Header · ThemeToggle · Hero · Sobre · Experiencia · Proyectos · Stack · Footer
 ├── data/         site.ts · experiencia.ts · proyectos.ts · stack.ts · stackIcons.ts
-├── layouts/      Base.astro (head, SEO, script de tema, reloj, reveal)
-├── pages/        index.astro
+├── i18n/         ui.ts (idiomas, textos de la interfaz, idiomaDeUrl)
+├── layouts/      Base.astro (head, SEO, hreflang, script de tema, reloj, reveal)
+├── pages/        index.astro (es) · en/index.astro · ca/index.astro
 └── styles/       global.css (tokens, tipografía, carrusel, reveal)
 scripts/
 └── gen-icons.mjs Genera stackIcons.ts a partir de SVGs de simple-icons
