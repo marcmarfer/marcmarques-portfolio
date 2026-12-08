@@ -38,7 +38,7 @@ export const proyectos: Proyecto[] = [
       "Campañas con guion, encuestas y reparto de llamadas creados con IA, y un bot de voz que trabaja como un operador más.",
       "Gestión de operadores y WhatsApp integrado, con bandeja compartida y plantillas.",
     ],
-    tags: ["React", "TypeScript", "Node.js", "WebRTC"],
+    tags: ["React", "Node.js", "WebRTC", "OpenAI", "Deepgram"],
     url: "",
   },
   {
@@ -51,7 +51,7 @@ export const proyectos: Proyecto[] = [
       "Seguimiento en directo, con grabación, transcripción y resumen de cada llamada.",
       "Bots que atienden las llamadas perdidas y toman el recado.",
     ],
-    tags: ["React", "TypeScript", "Supabase", "IA de voz"],
+    tags: ["React", "TypeScript", "Supabase", "Telnyx AI"],
     url: "",
   },
   {
