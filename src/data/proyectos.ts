@@ -17,7 +17,7 @@ export const proyectos: Proyecto[] = [
     descripcion:
       "Un taller mecánico real lo usa cada día para llevar todo el negocio, desde que entra un coche hasta que se cobra.",
     puntos: [
-      "Toda la gestión conectada: clientes, vehículos, órdenes de reparación, albaranes con su margen y caja. El cliente sigue su reparación desde un enlace, sin registrarse.",
+      "Toda la gestión conectada: clientes, vehículos, órdenes de reparación, albaranes con su margen y caja.",
       "Inicio con los números del taller de un vistazo, cada uno con su gráfica, y avisos de lo urgente: coches listos sin recoger, trabajos que se pasan de horas, reparaciones paradas.",
       "Estadísticas con gráficas de caja, reparaciones, clientes, equipo y recambios, comparadas con el periodo anterior.",
       "Fichaje con QR desde el móvil y cronómetro por coche: se sabe lo que cuesta de verdad cada trabajo.",
