@@ -46,7 +46,7 @@ export const experiencia: Puesto[] = [
         alto: 1200,
         titulo: "Presentando Otio",
         descripcion:
-          "Con mi socio en un encuentro de emprendimiento, presentando el proyecto y preguntando por el suyo al fundador de Haddock.",
+          "Con mi socio en un encuentro de emprendimiento, presentando el proyecto y preguntando al fundador de Haddock por el suyo y por el emprendimiento en general.",
       },
       {
         src: "/experiencia/otio-mwc.webp",
