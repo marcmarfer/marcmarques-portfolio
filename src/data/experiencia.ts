@@ -46,14 +46,15 @@ export const experiencia: Puesto[] = [
     puesto: "Cofundador y desarrollador full‑stack",
     empresa: "Otio",
     descripcion:
-      "Plataforma de venta de entradas para catas y experiencias, construida desde cero: usuarios, actividades, pagos y compra completa.",
+      "Plataforma de venta de entradas para catas y experiencias, construida desde cero: gestión de usuarios, creación de actividades y pagos. Exploré la viabilidad de la idea en contacto directo con productores y organizadores y en eventos de emprendimiento.",
     tags: ["Laravel", "Vue", "Inertia"],
   },
   {
     periodo: "2023 – 2024",
     puesto: "Desarrollador web",
-    empresa: "DigaliX",
+    empresa: "DigaliX Solutions",
     descripcion:
-      "Backoffice de una experiencia interactiva del Casino de Barcelona y herramientas internas para actividades con simuladores.",
+      "Herramientas internas, como los sistemas de control de actividades con simuladores, y el backoffice a medida de un juego interactivo del Casino de Barcelona, en el que seguí hasta su entrega.",
+    tags: ["TypeScript", "Node.js", "MySQL"],
   },
 ];
