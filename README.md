@@ -51,7 +51,8 @@ npm run dev      # http://localhost:4321
   nuevos proyectos" encima del hero.
 - **Proyectos:** cada entrada acepta `periodo`, `titulo`, `descripcion`, `detalle[]` (lo que despliega «Ver más»), `tags[]`
   y `url` opcional. Si `url` está vacío, la fila se muestra sin enlace ni flecha.
-- **Experiencia:** cada puesto acepta `periodo`, `puesto`, `empresa`, `descripcion` y `tags[]` opcional.
+- **Experiencia:** cada puesto acepta `periodo`, `puesto`, `empresa`, `descripcion`, `tags[]` opcional y `fotos[]` opcional
+  (imágenes en `public/experiencia/`, se despliegan con «Ver fotos»).
 - **Avatar:** `Sobre.astro` espera `public/avatar.webp` (28×28, recorte circular).
 - Los iconos del stack son los oficiales de [simple-icons](https://simpleicons.org)
   (licencia CC0), monocromos con `fill: currentColor`. Para añadir o quitar una

@@ -37,6 +37,50 @@ import { experiencia } from "../data/experiencia";
               <p class="mt-1.5 max-w-[54ch] text-[0.95rem] leading-[1.5] text-[color-mix(in_srgb,var(--muted)_62%,var(--ink-soft))]">
                 {e.descripcion}
               </p>
+              {e.fotos && (
+                <details class="puesto-fotos mt-2.5 max-w-[620px]">
+                  <summary class="inline-flex cursor-pointer list-none items-center gap-1.5 text-[13px] text-[var(--ink-soft)] transition-colors hover:text-[var(--ink)] [&::-webkit-details-marker]:hidden">
+                    <span class="ver-fotos">Ver fotos</span>
+                    <span class="ocultar-fotos">Ocultar fotos</span>
+                    <svg
+                      class="chevron transition-transform duration-200 motion-reduce:transition-none"
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <div class="mt-4 grid gap-x-5 gap-y-6 sm:grid-cols-2">
+                    {e.fotos.map((foto) => (
+                      <figure>
+                        <a href={foto.src} target="_blank" rel="noopener noreferrer" class="block cursor-zoom-in">
+                          <img
+                            src={foto.src}
+                            alt={foto.alt}
+                            width={foto.ancho}
+                            height={foto.alto}
+                            loading="lazy"
+                            decoding="async"
+                            class="aspect-[4/3] w-full rounded-md border border-[var(--line)] object-cover"
+                            style={foto.encuadre ? `object-position: ${foto.encuadre}` : undefined}
+                          />
+                        </a>
+                        <figcaption class="mt-2.5 text-[13px] leading-[1.45] text-[color-mix(in_srgb,var(--muted)_62%,var(--ink-soft))]">
+                          <span class="block text-[var(--ink)]">{foto.titulo}</span>
+                          {foto.descripcion}
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </details>
+              )}
             </div>
 
             {e.tags && (
@@ -50,3 +94,16 @@ import { experiencia } from "../data/experiencia";
     </div>
   </div>
 </section>
+
+<style>
+  .puesto-fotos .ocultar-fotos,
+  .puesto-fotos[open] .ver-fotos {
+    display: none;
+  }
+  .puesto-fotos[open] .ocultar-fotos {
+    display: inline;
+  }
+  .puesto-fotos[open] .chevron {
+    transform: rotate(180deg);
+  }
+</style>
