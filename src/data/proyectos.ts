@@ -30,9 +30,9 @@ export const proyectos: Proyecto[] = [
     resumen:
       "Proyecto profesional. Plataforma de call center para campañas de llamadas, con teléfono en el navegador.",
     parrafos: [
-      "Su punto fuerte es lo que pasa durante la llamada. La IA transcribe en directo y propone las etiquetas y el resultado; al colgar, audita la llamada según las normas de la campaña, con nota y la frase que la justifica. Los operadores pueden hacer consultas y transferencias a otros operadores y grupos sin salir de la llamada.",
+      "Su punto fuerte es lo que pasa durante la llamada. La IA transcribe la conversación en directo y propone cómo clasificarla: de qué se ha hablado y en qué ha quedado. Al colgar, la audita según las normas de la campaña, con una nota y la frase que la justifica. Los operadores pueden consultar a un compañero o transferir la llamada a otro operador o grupo sin salir de ella.",
       "Cada llamada entra por un flujo que la reparte según el horario, los festivos y el tipo de cliente, con grupos de operadores, colas con música, buzón y desvío a un bot.",
-      "Cada campaña se gestiona de principio a fin: importación de leads, guion y normativas generados con IA a partir de un argumentario, encuestas, reparto automático entre operadores y el bot de voz, rellamadas, e informes con embudo de conversión, rendimiento por operador y calidad.",
+      "Cada campaña se gestiona de principio a fin: carga de los contactos a llamar, guion y normas de calidad generados con IA a partir del argumentario de venta, encuestas, reparto automático de las llamadas entre los operadores y el bot de voz, rellamadas programadas, e informes de conversión, rendimiento por operador y calidad.",
       "Lo completan WhatsApp con bandeja compartida y un panel para administrar varios clientes.",
     ],
     tags: ["React", "Node.js", "WebRTC", "OpenAI", "Deepgram"],
