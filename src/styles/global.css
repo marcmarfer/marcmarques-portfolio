@@ -85,25 +85,13 @@
     text-decoration-color: var(--accent);
   }
 
-  /* Trazo de rotulador dibujado a mano, detrás del texto */
   .resalte {
     color: var(--ink);
     white-space: nowrap;
-    padding: 0 0.22em;
-    margin: 0 -0.22em;
-    background-repeat: no-repeat;
-    background-size: 100% 1em;
-    background-position: 0 64%;
-    background-image: var(--trazo);
-  }
-  .resalte-a {
-    --trazo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M3 9 C 30 3 62 10 99 5 S 170 2 197 7 C 200 15 196 25 199 33 C 164 38 122 33 83 37 S 27 33 2 38 C 0 28 4 19 3 9 Z' fill='%23f2cf3b' fill-opacity='.3'/%3E%3C/svg%3E");
-  }
-  .resalte-b {
-    --trazo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M5 5 C 41 9 76 2 113 7 S 173 9 198 4 C 196 14 200 24 197 36 C 159 32 119 38 78 34 S 31 38 1 33 C 4 25 0 14 5 5 Z' fill='%23f2cf3b' fill-opacity='.3'/%3E%3C/svg%3E");
-  }
-  .resalte-c {
-    --trazo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M1 8 C 36 4 71 10 106 4 S 169 8 200 9 C 197 18 200 27 196 37 C 161 34 126 37 89 33 S 29 37 3 35 C 1 26 3 17 1 8 Z' fill='%23f2cf3b' fill-opacity='.3'/%3E%3C/svg%3E");
+    padding: 0.05em 0.2em;
+    margin: 0 -0.2em;
+    border-radius: 3px;
+    background-color: color-mix(in srgb, #f2cf3b 30%, transparent);
   }
 
   /* Etiqueta de sección */
