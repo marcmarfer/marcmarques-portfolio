@@ -11,17 +11,23 @@ const slugToName = {
   typescript: "TypeScript",
   react: "React",
   vuedotjs: "Vue",
+  nextdotjs: "Next.js",
   astro: "Astro",
   nodedotjs: "Node.js",
   laravel: "Laravel",
   tailwindcss: "Tailwind CSS",
   supabase: "Supabase",
-  mysql: "MySQL",
+  postgresql: "PostgreSQL",
   docker: "Docker",
-  vite: "Vite",
+  cloudflare: "Cloudflare",
+  claude: "Claude",
+  googlegemini: "Gemini",
   git: "Git",
-  figma: "Figma",
 };
+
+// Nombres que reutilizan el icono de otro (p. ej. React Native usa el de React).
+// OpenAI no está en simple-icons: se muestra solo con el nombre.
+const alias = { "React Native": "React" };
 
 const dir = process.argv[2] || "./icons-src";
 const out = {};
@@ -31,6 +37,7 @@ for (const [slug, name] of Object.entries(slugToName)) {
   if (!d) throw new Error(`sin <path d> en ${slug}.svg`);
   out[name] = d;
 }
+for (const [name, from] of Object.entries(alias)) out[name] = out[from];
 
 writeFileSync(
   "src/data/stackIcons.ts",

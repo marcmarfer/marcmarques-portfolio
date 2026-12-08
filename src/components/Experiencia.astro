@@ -1,0 +1,42 @@
+---
+import { experiencia } from "../data/experiencia";
+---
+
+<section
+  id="experiencia"
+  class="scroll-mt-24 border-t border-[var(--line)] py-28 sm:py-32"
+>
+  <div class="mx-auto max-w-[1180px] px-6 sm:px-10">
+    <div data-reveal class="text-center">
+      <p class="eyebrow">Experiencia</p>
+      <h2
+        class="mx-auto mt-4 max-w-[780px] text-[1.75rem] font-medium leading-[1.16] tracking-[-0.02em] sm:text-[2.5rem]"
+      >
+        Dónde he trabajado.{" "}
+        <span class="text-[var(--muted)]">Software en producción.</span>
+      </h2>
+    </div>
+
+    <div class="mt-14 sm:mt-16">
+      {
+        experiencia.map((e, i) => (
+          <div
+            data-reveal={String(i)}
+            class="grid grid-cols-1 gap-x-6 gap-y-1 border-t border-[var(--line)] px-1 py-7 last:border-b sm:grid-cols-[104px_1fr] sm:items-baseline sm:gap-9 sm:py-8"
+          >
+            <span class="text-sm text-[var(--muted)]">{e.periodo}</span>
+            <span class="sm:col-start-2">
+              <span class="block text-[1.375rem] font-medium tracking-[-0.01em]">
+                {e.puesto}
+                <span class="text-[var(--muted)]"> · {e.empresa}</span>
+              </span>
+              <span class="mt-1.5 block max-w-[70ch] text-[0.95rem] leading-[1.5] text-[var(--muted)]">
+                {e.descripcion}
+              </span>
+            </span>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

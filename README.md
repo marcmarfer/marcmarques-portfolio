@@ -8,11 +8,11 @@ con [Astro](https://astro.build) y [Tailwind CSS v4](https://tailwindcss.com).
 
 ## Qué incluye
 
-- Hero, sobre mí, carrusel de stack, listado de proyectos y contacto
+- Hero, sobre mí, experiencia, listado de proyectos, carrusel de stack y contacto
 - Modo claro/oscuro (respeta el sistema y se guarda en `localStorage`)
 - Aparición al hacer scroll (`data-reveal`) y carrusel infinito del stack
 - `prefers-reduced-motion`: sin animaciones si el usuario lo pide
-- SEO básico: título, descripción, canonical y Open Graph
+- SEO básico: título, descripción, canonical y Open Graph con imagen (`public/og.png`)
 
 ## Puesta en marcha
 
@@ -36,6 +36,7 @@ npm run dev      # http://localhost:4321
 | Texto de "Sobre mí"                              | `src/components/Sobre.astro`                       |
 | Foto del chip de "Sobre mí"                      | `public/avatar.webp`                               |
 | Proyectos                                        | `src/data/proyectos.ts`                            |
+| Experiencia                                      | `src/data/experiencia.ts`                          |
 | Tecnologías del carrusel                         | `src/data/stack.ts`                                |
 | Iconos del carrusel                              | `src/data/stackIcons.ts` (regenerar con `scripts/gen-icons.mjs`) |
 | Colores del tema (claro y oscuro)                | `src/styles/global.css` (`:root` y `:root.dark`)   |
@@ -64,8 +65,8 @@ npm run dev      # http://localhost:4321
 
 ```
 src/
-├── components/   Header · ThemeToggle · Hero · Sobre · Stack · Proyectos · Footer
-├── data/         site.ts · proyectos.ts · stack.ts · stackIcons.ts
+├── components/   Header · ThemeToggle · Hero · Sobre · Experiencia · Proyectos · Stack · Footer
+├── data/         site.ts · experiencia.ts · proyectos.ts · stack.ts · stackIcons.ts
 ├── layouts/      Base.astro (head, SEO, script de tema, reloj, reveal)
 ├── pages/        index.astro
 └── styles/       global.css (tokens, tipografía, carrusel, reveal)
