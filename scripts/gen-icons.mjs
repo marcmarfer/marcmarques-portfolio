@@ -20,13 +20,14 @@ const slugToName = {
   postgresql: "PostgreSQL",
   docker: "Docker",
   cloudflare: "Cloudflare",
+  openai: "OpenAI",
   claude: "Claude",
   googlegemini: "Gemini",
   git: "Git",
 };
 
 // Nombres que reutilizan el icono de otro (p. ej. React Native usa el de React).
-// OpenAI no está en simple-icons: se muestra solo con el nombre.
+// OpenAI ya no está en la rama develop de simple-icons: su .svg se descarga de la etiqueta 13.21.0.
 const alias = { "React Native": "React" };
 
 const dir = process.argv[2] || "./icons-src";

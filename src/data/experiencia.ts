@@ -1,9 +1,18 @@
+export interface Producto {
+  titulo: string;
+  descripcion: string;
+}
+
 export interface Puesto {
   /** Año o periodo */
   periodo: string;
   puesto: string;
   empresa: string;
   descripcion: string;
+  /** Productos en los que se ha trabajado en ese puesto, resumidos. */
+  productos?: Producto[];
+  /** Tecnologías separadas visualmente por · */
+  tags?: string[];
 }
 
 export const experiencia: Puesto[] = [
@@ -12,14 +21,33 @@ export const experiencia: Puesto[] = [
     puesto: "Ingeniero de software full‑stack",
     empresa: "OLR Software",
     descripcion:
-      "Plataforma de telefonía, CRM e IA en producción. Desarrollador principal del escritorio de call center con teléfono en el navegador, de una API de más de 300 endpoints que comparten varias aplicaciones, de la consola de líneas telefónicas y de la app móvil de telefonía. Agentes de voz y análisis de llamadas con IA.",
+      "Desarrollo los productos de telefonía e IA de la empresa, del backend a la interfaz, y la API que comparten.",
+    productos: [
+      {
+        titulo: "Call center con IA en tiempo real",
+        descripcion:
+          "Plataforma de call center en el navegador para campañas de llamadas. La IA transcribe y clasifica cada llamada mientras ocurre y audita su calidad al terminar.",
+      },
+      {
+        titulo: "Llamadas automáticas con agente de voz",
+        descripcion:
+          "Aplicación en producción para lanzar tandas de llamadas que hace un agente de voz con IA y revisar después el resultado, la grabación y el resumen de cada una.",
+      },
+      {
+        titulo: "Consola de líneas telefónicas",
+        descripcion:
+          "Consola central para administrar la telefonía de todas las aplicaciones: números, líneas, recorrido de las llamadas, WhatsApp y costes.",
+      },
+    ],
+    tags: ["React", "TypeScript", "Node.js", "Supabase", "WebRTC"],
   },
   {
     periodo: "2024 – 2025",
     puesto: "Cofundador y desarrollador full‑stack",
     empresa: "Otio",
     descripcion:
-      "Plataforma de venta de entradas para catas y experiencias, construida desde cero: usuarios, actividades, pagos y compra completa. Laravel, Vue e Inertia.",
+      "Plataforma de venta de entradas para catas y experiencias, construida desde cero: usuarios, actividades, pagos y compra completa.",
+    tags: ["Laravel", "Vue", "Inertia"],
   },
   {
     periodo: "2023 – 2024",
