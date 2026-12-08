@@ -22,7 +22,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Call center con IA en tiempo real",
     descripcion:
-      "Proyecto profesional. Escritorio del agente con teléfono en el navegador, colas de leads, campañas e informes. Durante la llamada, transcripción en directo e IA que sugiere el resultado; después, auditoría de calidad. Hice casi todo el front y el backend de telefonía: enrutado por horarios, desbordamiento, grupos y buzón de voz.",
+      "Proyecto profesional. Escritorio del agente con teléfono en el navegador, colas de leads, campañas e informes. Durante la llamada, transcripción en directo e IA que sugiere el resultado; después, auditoría de calidad. Por debajo, telefonía propia: enrutado por horarios, desbordamiento, grupos y buzón de voz.",
     tags: ["React", "TypeScript", "Node.js", "WebRTC"],
     url: "",
   },
@@ -30,7 +30,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Llamadas automáticas con agente de voz",
     descripcion:
-      "Proyecto profesional, hecho entero por mí y en producción. Lanza tandas de llamadas con un agente de voz de IA: importa los números desde CSV o Excel, las programa y las sigue en vivo con grabación y transcripción. Los bots también atienden las llamadas perdidas y toman el recado.",
+      "Proyecto profesional, en producción. Lanza tandas de llamadas con un agente de voz de IA: importa los números desde CSV o Excel, las programa y las sigue en vivo con grabación y transcripción. Los bots también atienden las llamadas perdidas y toman el recado.",
     tags: ["React", "TypeScript", "Supabase", "IA de voz"],
     url: "",
   },
