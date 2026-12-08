@@ -55,6 +55,6 @@ export const experiencia: Puesto[] = [
     empresa: "DigaliX Solutions",
     descripcion:
       "Herramientas internas, como los sistemas de control de actividades con simuladores, y el backoffice a medida de un juego interactivo del Casino de Barcelona, en el que seguí hasta su entrega.",
-    tags: ["TypeScript", "Node.js", "MySQL"],
+    tags: ["Angular", "Node.js", "MySQL"],
   },
 ];
