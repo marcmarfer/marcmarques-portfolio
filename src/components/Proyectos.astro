@@ -33,8 +33,18 @@ import { proyectos } from "../data/proyectos";
                 <span class="inline-block text-[1.375rem] font-medium tracking-[-0.01em] transition-transform duration-200 will-change-transform group-hover:translate-x-1 motion-reduce:transform-none! motion-reduce:transition-none">
                   {p.titulo}
                 </span>
-                <span class="mt-1.5 block max-w-[66ch] text-[0.95rem] leading-[1.6] text-[var(--muted)]">
-                  {p.descripcion}
+                <span class="mt-1.5 block max-w-[66ch] text-[0.95rem] leading-[1.6] text-[var(--ink-soft)]">
+                  {p.resumen}
+                </span>
+                <span class="mt-4 grid max-w-[78ch] gap-y-2.5 text-[0.9rem] leading-[1.55] sm:grid-cols-[124px_1fr] sm:gap-x-5">
+                  {p.bloques.map((b) => (
+                    <>
+                      <span class="text-[13px] leading-[1.7] text-[var(--ink-soft)]">
+                        {b.titulo}
+                      </span>
+                      <span class="-mt-2 text-[var(--muted)] sm:mt-0">{b.texto}</span>
+                    </>
+                  ))}
                 </span>
               </span>
 
