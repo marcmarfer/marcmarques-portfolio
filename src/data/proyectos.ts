@@ -14,7 +14,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2024 – hoy",
     titulo: "NTC DMS",
     descripcion:
-      "El sistema con el que un taller mecánico lleva su día a día: órdenes de reparación, caja, fichaje por QR, horas por coche, recambios y estadísticas. Incluye un asistente con IA que responde con tablas y gráficos sobre los datos del negocio y lee los tickets de gasto.",
+      "Hecho a medida para un taller mecánico real, que lo usa cada día para llevar todo el negocio: órdenes de reparación, caja, fichaje de los mecánicos por QR, horas por coche y recambios. Incluye un asistente con IA al que el dueño pregunta por sus números y que lee los tickets de gasto.",
     tags: ["Laravel", "Vue", "Claude", "Docker"],
     url: "https://ntc-demo.marcmarques.com",
   },
