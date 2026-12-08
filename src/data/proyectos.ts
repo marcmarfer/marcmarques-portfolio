@@ -30,8 +30,8 @@ export const proyectos: Proyecto[] = [
     resumen:
       "Proyecto profesional. Plataforma de call center para campañas de llamadas, con teléfono en el navegador.",
     parrafos: [
-      "Su núcleo es el sistema de llamadas: flujos que se diseñan en un editor visual, con reglas por horario, festivos, tipo de cliente o asesor, grupos de operadores, colas con música, buzón y desvío a un bot, además de consultas y transferencias entre operadores y grupos durante la llamada.",
-      "Mientras se habla, la IA transcribe en directo y propone las etiquetas y el resultado de la llamada. Al colgar, la audita según las normas de la campaña, con nota y la frase que la justifica.",
+      "Su punto fuerte es lo que pasa durante la llamada. La IA transcribe en directo y propone las etiquetas y el resultado; al colgar, audita la llamada según las normas de la campaña, con nota y la frase que la justifica. Los operadores pueden hacer consultas y transferencias a otros operadores y grupos sin salir de la llamada.",
+      "Cada llamada entra por un flujo que la reparte según el horario, los festivos y el tipo de cliente, con grupos de operadores, colas con música, buzón y desvío a un bot.",
       "Cada campaña se gestiona de principio a fin: importación de leads, guion y normativas generados con IA a partir de un argumentario, encuestas, reparto automático entre operadores y el bot de voz, rellamadas, e informes con embudo de conversión, rendimiento por operador y calidad.",
       "Lo completan WhatsApp con bandeja compartida y un panel para administrar varios clientes.",
     ],
@@ -59,7 +59,7 @@ export const proyectos: Proyecto[] = [
     parrafos: [
       "Cubre todo el ciclo de una línea: compra de números geográficos o comerciales, con envío automático de la documentación legal y aviso cuando un justificante va a caducar, asignación a cada aplicación, operadores con su estado de conexión, y liberación con un control que impide soltar un número que siga en uso. Todo se lee en directo del operador de telefonía y de Meta.",
       "En WhatsApp gestiona las cuentas de Meta Business, las plantillas con su revisión y la calidad de cada número. En costes, analiza cada llamada y mensaje por línea, país o motivo, con la calidad del audio, el uso por aplicación y las líneas candidatas a liberar, y lleva la facturación: saldo, recarga automática, alertas y facturas.",
-      "Incluye además un historial de cambios auditable y el editor de flujos de llamada que usan todas las aplicaciones.",
+      "Incluye el editor visual de flujos de llamada para todas las aplicaciones: se dibuja el recorrido de cada llamada con plantillas de inicio, reglas por horario y festivos, grupos que suenan a la vez o por turnos, desbordamientos, buzón, desvío a un bot de recados y mensajes grabados con el micrófono o generados a partir de texto. Todos los cambios quedan en un historial auditable.",
     ],
     tags: ["React", "TypeScript", "React Flow", "PWA"],
     url: "",
