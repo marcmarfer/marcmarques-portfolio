@@ -37,7 +37,7 @@ export const experiencia: Puesto[] = [
     empresa: "Otio",
     descripcion:
       "Plataforma de venta de entradas para experiencias de catas, construida desde cero: un catálogo en el que las empresas del sector podían publicar y gestionar sus propias experiencias y los clientes podían comprarlas. Nos reunimos con empresas del sector para validar la idea y llevamos la startup al Mobile World Congress y a los encuentros del CEBA, entre otras iniciativas emprendedoras.",
-    tags: ["Laravel", "Vue", "Inertia"],
+    tags: ["Laravel", "Vue", "Inertia", "MySQL"],
     fotos: [
       {
         src: "/experiencia/otio-mwc.webp",
