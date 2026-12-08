@@ -30,7 +30,7 @@ const parts = site.claimMain.split(/\{([^}]+)\}/);
     class="mx-auto max-w-[940px] text-[2.35rem] font-medium leading-[1.12] tracking-[-0.022em] sm:text-[3.75rem] sm:leading-[1.09]"
   >
     <span class="text-[var(--muted)]">{site.claimLead}</span>{" "}
-    {parts.map((part, i) => (i % 2 === 1 ? <em>{part}</em> : <span>{part}</span>))}
+    {parts.map((part, i) => (i % 2 === 1 ? <em class="resalte">{part}</em> : <span>{part}</span>))}
   </h1>
 
   <a
