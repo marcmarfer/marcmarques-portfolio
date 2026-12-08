@@ -12,9 +12,9 @@ export interface Proyecto {
 export const proyectos: Proyecto[] = [
   {
     periodo: "2024 – hoy",
-    titulo: "Panel de gestión del taller",
+    titulo: "NTC DMS",
     descripcion:
-      "El sistema con el que trabaja el taller de mi padre: clientes, vehículos, órdenes de trabajo, albaranes y seguimiento de la reparación por email sin registrarse. Incluye un asistente con IA que responde preguntas sobre el negocio con consultas de solo lectura y tope de gasto.",
+      "Sistema de gestión con el que trabaja a diario un taller mecánico: clientes, vehículos, órdenes de trabajo, albaranes y seguimiento de la reparación por email sin registrarse. Incluye un asistente con IA que responde preguntas sobre el negocio con consultas de solo lectura y tope de gasto.",
     tags: ["Laravel", "Vue", "Claude", "Docker"],
     url: "https://ntc-demo.marcmarques.com",
   },
