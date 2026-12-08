@@ -28,7 +28,7 @@ export const experiencia: Puesto[] = [
     puesto: "Ingeniero de software full‑stack",
     empresa: "OLR Software",
     descripcion:
-      "Desarrollo aplicaciones de telefonía e IA, del backend a la interfaz. Entre ellas, una plataforma de call center en el navegador que gestiona campañas y usa IA para transcribir y auditar cada conversación, un sistema de llamadas automáticas con agentes de voz y un panel para administrar todas las líneas telefónicas de las distintas aplicaciones, desde su compra hasta la mensajería y los flujos de llamada.",
+      "Desarrollo aplicaciones de telefonía e IA, del backend a la interfaz. Entre ellas, una plataforma de call center en el navegador que gestiona campañas y usa IA para transcribir, clasificar y auditar cada conversación, un sistema de llamadas automáticas con agentes de voz y un panel para administrar todas las líneas telefónicas de las distintas aplicaciones, desde su compra hasta la mensajería y los flujos de llamada.",
     tags: ["React", "Node.js", "Supabase", "WebRTC", "IA"],
   },
   {
