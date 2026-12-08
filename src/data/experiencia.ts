@@ -40,23 +40,43 @@ export const experiencia: Puesto[] = [
     tags: ["Laravel", "Vue", "Inertia", "MySQL"],
     fotos: [
       {
+        src: "/experiencia/otio-presentacion.webp",
+        alt: "Marc y su socio presentan Otio ante una sala de asistentes, junto a dos ponentes sentados",
+        ancho: 1600,
+        alto: 1200,
+        titulo: "Presentando Otio",
+        descripcion:
+          "Con mi socio en un encuentro de emprendimiento, presentando el proyecto y preguntando por el suyo al fundador de Haddock.",
+      },
+      {
         src: "/experiencia/otio-mwc.webp",
         alt: "Los dos cofundadores de Otio delante del rótulo luminoso de 4YFN en el Mobile World Congress",
-        ancho: 600,
-        alto: 800,
+        ancho: 1200,
+        alto: 1600,
         titulo: "Mobile World Congress · Barcelona",
         descripcion:
           "En el 4YFN como cofundador de Otio, para dar visibilidad al proyecto y conectar con otros profesionales del sector.",
-        encuadre: "50% 74%",
+        encuadre: "50% 76%",
       },
       {
-        src: "/experiencia/otio-ceba.webp",
-        alt: "Sala llena de asistentes escuchando a dos ponentes en un encuentro de emprendimiento del CEBA",
-        ancho: 800,
-        alto: 598,
-        titulo: "Encuentros de emprendimiento en el CEBA",
+        src: "/experiencia/otio-talent-arena.webp",
+        alt: "Ponente en el escenario de Talent Arena, con una pantalla grande detrás",
+        ancho: 1200,
+        alto: 1600,
+        titulo: "Talent Arena · Barcelona",
         descripcion:
-          "Encuentros con fundadores y perfiles sénior del ecosistema, donde presenté Otio y aprendí sobre validación de producto y ventas.",
+          "El mismo día, en la charla de midudev, uno de mis referentes, con quien pudimos hablar un rato después.",
+        encuadre: "50% 54%",
+      },
+      {
+        src: "/experiencia/otio-curso-marketing.webp",
+        alt: "Foto de grupo de los asistentes a un curso de marketing en un aula con ordenadores",
+        ancho: 900,
+        alto: 1600,
+        titulo: "Curso de marketing",
+        descripcion:
+          "Formación a la que fuimos durante el proceso, para aprender a dar a conocer el proyecto.",
+        encuadre: "50% 60%",
       },
     ],
   },
