@@ -75,7 +75,7 @@ export const experiencia: Puesto[] = [
         alto: 1600,
         titulo: "Curso de marketing",
         descripcion:
-          "Formación a la que fuimos durante el proceso, para aprender a dar a conocer el proyecto.",
+          "Formación a la que fuimos durante el proceso, para aprender a dar a conocer el proyecto y trabajar tanto su marca como nuestra marca personal.",
         encuadre: "50% 60%",
       },
     ],
