@@ -10,12 +10,16 @@ const parts = site.claimMain.split(/\{([^}]+)\}/);
     site.disponible && (
       <span
         data-reveal
-        class="mb-10 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[13px] text-[var(--muted)]"
+        class="mb-10 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[13px] text-[var(--muted)]"
       >
-        <span class="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
-        Disponible para nuevos proyectos
-        <span aria-hidden="true">·</span>
-        <span class="text-[var(--ink-soft)]">{site.experiencia}</span>
+        <span class="inline-flex items-center gap-2 rounded-full border border-[var(--line)] py-1 pr-3 pl-2.5 text-[var(--ink-soft)]">
+          <span class="relative flex h-2 w-2">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#3fb97f] opacity-60 motion-reduce:animate-none" />
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-[#3fb97f]" />
+          </span>
+          Disponible para nuevos proyectos
+        </span>
+        <span>{site.experiencia}</span>
       </span>
     )
   }
