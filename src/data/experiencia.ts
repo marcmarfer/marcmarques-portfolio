@@ -46,7 +46,7 @@ export const experiencia: Puesto[] = [
     puesto: "Cofundador y desarrollador full‑stack",
     empresa: "Otio",
     descripcion:
-      "Plataforma de venta de entradas para catas y experiencias, construida desde cero: gestión de usuarios, creación de actividades y pagos. Exploré la viabilidad de la idea en contacto directo con productores y organizadores y en eventos de emprendimiento.",
+      "Plataforma de venta de entradas para experiencias de catas, construida desde cero: un catálogo en el que las empresas del sector publicaban sus propias experiencias y los clientes las compraban. Nos reunimos con empresas del sector para validar la idea y llevamos la startup a eventos de emprendimiento como el CEBA y al Mobile World Congress.",
     tags: ["Laravel", "Vue", "Inertia"],
   },
   {
