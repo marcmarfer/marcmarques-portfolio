@@ -88,9 +88,15 @@
   .resalte {
     color: var(--ink);
     white-space: nowrap;
+    padding: 0 0.14em;
+    margin: 0 -0.14em;
     background-image: linear-gradient(
-      color-mix(in srgb, #f2cf3b 28%, transparent),
-      color-mix(in srgb, #f2cf3b 28%, transparent)
+      98deg,
+      transparent 0.8%,
+      color-mix(in srgb, #f2cf3b 22%, transparent) 2.4%,
+      color-mix(in srgb, #f2cf3b 34%, transparent) 60%,
+      color-mix(in srgb, #f2cf3b 26%, transparent) 97%,
+      transparent 99.4%
     );
     background-repeat: no-repeat;
     background-size: 100% 0.92em;
