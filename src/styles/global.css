@@ -24,7 +24,6 @@
   --muted: #a6a49e;
   --line: #e4e2db;
   --accent: #5c667d;
-  --marker: #f2cf3b;
 }
 
 :root.dark {
@@ -35,7 +34,6 @@
   --muted: #82807a;
   --line: #2c2b27;
   --accent: #8791a8;
-  --marker: #e9c53a;
 }
 
 @layer base {
@@ -53,8 +51,8 @@
   }
 
   ::selection {
-    background-color: color-mix(in srgb, var(--marker) 50%, transparent);
-    color: var(--ink);
+    background-color: var(--accent);
+    color: #fff;
   }
 
   a {
@@ -83,8 +81,8 @@
       color 0.18s var(--ease-out);
   }
   .link-u:hover {
-    color: var(--ink);
-    text-decoration-color: var(--marker);
+    color: var(--accent);
+    text-decoration-color: var(--accent);
   }
 
   .resalte {
@@ -95,9 +93,9 @@
     background-image: linear-gradient(
       98deg,
       transparent 0.8%,
-      color-mix(in srgb, var(--marker) 22%, transparent) 2.4%,
-      color-mix(in srgb, var(--marker) 34%, transparent) 60%,
-      color-mix(in srgb, var(--marker) 26%, transparent) 97%,
+      color-mix(in srgb, #f2cf3b 22%, transparent) 2.4%,
+      color-mix(in srgb, #f2cf3b 34%, transparent) 60%,
+      color-mix(in srgb, #f2cf3b 26%, transparent) 97%,
       transparent 99.4%
     );
     background-repeat: no-repeat;
