@@ -76,9 +76,9 @@ export const experiencia: Puesto[] = [
           ca: "Presentant Otio",
         },
         descripcion: {
-          es: "Con mi socio en un encuentro de emprendimiento del CEBA, presentando el proyecto y preguntando al fundador de Haddock por el suyo y por el emprendimiento en general.",
-          en: "With my co-founder at a CEBA entrepreneurship meetup, presenting the project and asking the founder of Haddock about his own and about entrepreneurship in general.",
-          ca: "Amb el meu soci en una trobada d'emprenedoria del CEBA, presentant el projecte i preguntant al fundador de Haddock pel seu i per l'emprenedoria en general.",
+          es: "Con mi socio en un encuentro de emprendimiento del CEBA (Centre Empresarial i Bressol de l'Alt Empordà), presentando el proyecto y preguntando al fundador de Haddock por el suyo y por el emprendimiento en general.",
+          en: "With my co-founder at an entrepreneurship meetup at CEBA (Centre Empresarial i Bressol de l'Alt Empordà), presenting the project and asking the founder of Haddock about his own and about entrepreneurship in general.",
+          ca: "Amb el meu soci en una trobada d'emprenedoria del CEBA (Centre Empresarial i Bressol de l'Alt Empordà), presentant el projecte i preguntant al fundador de Haddock pel seu i per l'emprenedoria en general.",
         },
       },
       {
