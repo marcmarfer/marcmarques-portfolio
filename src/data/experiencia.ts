@@ -29,7 +29,7 @@ export const experiencia: Puesto[] = [
     empresa: "OLR Software",
     descripcion:
       "Desarrollo las aplicaciones de telefonía e IA de la empresa, del backend a la interfaz. Entre ellas, una plataforma de call center en el navegador para gestionar campañas, con IA que transcribe y audita cada conversación; un sistema de llamadas automáticas con agentes de voz; y un panel para administrar todas las líneas telefónicas de las distintas aplicaciones, desde su compra hasta la mensajería y los flujos de llamada.",
-    tags: ["React", "Node.js", "Supabase", "WebRTC", "APIs de IA"],
+    tags: ["React", "Node.js", "Supabase", "WebRTC", "LLM", "Voice AI"],
   },
   {
     periodo: "2024 – 2025",
