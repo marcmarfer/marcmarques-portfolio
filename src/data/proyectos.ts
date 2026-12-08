@@ -28,12 +28,13 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Call center con IA en tiempo real",
     resumen:
-      "Proyecto profesional. Plataforma de call center para campañas de llamadas, con teléfono en el navegador.",
+      "Proyecto profesional. Plataforma de call center para campañas de llamadas, con teléfono, WhatsApp, SMS y correo en el navegador.",
     parrafos: [
-      "Durante la llamada, la IA transcribe la conversación en directo y va clasificando la llamada (su motivo y su resultado, entre otros datos), para que el operador solo tenga que confirmarlo. Al colgar, la IA audita también la calidad de la llamada: repasa una a una las normas de la campaña, indica cuáles se han cumplido y cuáles no, con la frase de la conversación que lo demuestra y una sugerencia de mejora, y pone una nota final sobre 100. Los operadores pueden consultar a un compañero o transferir la llamada a otro operador o grupo sin salir de ella.",
-      "Cada llamada entra por un flujo que la reparte según el horario, los festivos y el tipo de cliente, con grupos de operadores, colas con música, buzón y desvío a un bot.",
-      "Cada campaña se gestiona de principio a fin: carga de los contactos a llamar, guion y normas de calidad generados con IA a partir del argumentario de venta, encuestas, reparto automático de las llamadas entre los operadores y el bot de voz, rellamadas programadas, e informes de conversión, rendimiento por operador y calidad.",
-      "Lo completan WhatsApp con bandeja compartida y un panel para administrar varios clientes.",
+      "Durante la llamada, el operador tiene delante la ficha del cliente, el guion y la transcripción en directo. La IA va clasificando la llamada (su motivo y su resultado, entre otros datos) para que el operador solo tenga que confirmarlo, y desde la misma pantalla se agenda una cita, se consulta a un compañero o se transfiere la llamada a otra persona o grupo.",
+      "Al colgar, la IA audita la calidad: repasa una a una las normas de la campaña, indica cuáles se han cumplido y cuáles no, con la frase de la conversación que lo demuestra y una sugerencia de mejora, y pone una nota sobre 100 a cada llamada, a cada operador y también al bot.",
+      "Las campañas, de venta, posventa, calidad o encuesta, se montan a partir de un argumentario: la IA genera el guion y las normas de calidad, los contactos se importan con control de duplicados y se reparten entre los operadores de forma equilibrada o según su rendimiento, con el bot de voz como un operador más. Las rellamadas que vencen pasan al resto del equipo.",
+      "Cada cliente tiene su ficha, con un resumen hecho por IA y el historial unificado de llamadas, WhatsApp, SMS y correo, con sus grabaciones. En WhatsApp, cada operador tiene su línea personal y las compartidas de sus grupos.",
+      "Hay vistas distintas para agente, supervisor y administrador, con permisos por usuario; informes de conversión, rendimiento, calidad y costes; gestión del equipo, con grupos, vacaciones y bajas; flujos de llamada configurables; e integraciones como la entrada de contactos desde Salesforce.",
     ],
     tags: ["React", "Node.js", "WebRTC", "OpenAI", "Deepgram"],
     url: "",
