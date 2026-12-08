@@ -49,7 +49,7 @@ npm run dev      # http://localhost:4321
   palabra que va en cursiva serif. Ej.: `código {limpio} y sostenible.`
 - **Disponibilidad:** `disponible: true` muestra el punto "Disponible para
   nuevos proyectos" encima del hero.
-- **Proyectos:** cada entrada acepta `periodo`, `titulo`, `descripcion`, `tags[]`
+- **Proyectos:** cada entrada acepta `periodo`, `titulo`, `descripcion`, `detalle[]` (lo que despliega «Ver más»), `tags[]`
   y `url` opcional. Si `url` está vacío, la fila se muestra sin enlace ni flecha.
 - **Avatar:** `Sobre.astro` espera `public/avatar.webp` (28×28, recorte circular).
 - Los iconos del stack son los oficiales de [simple-icons](https://simpleicons.org)
