@@ -13,6 +13,7 @@ export const site = {
   descripcion:
     "Marc Marqués, ingeniero de software full-stack en Barcelona. Productos web y automatizaciones con IA, de la idea a producción.",
   disponible: true,
+  experiencia: "Más de 3 años de experiencia",
   email: "hola@marcmarques.com",
   redes: {
     github: "https://github.com/marcmarfer",

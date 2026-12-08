@@ -10,10 +10,12 @@ const parts = site.claimMain.split(/\{([^}]+)\}/);
     site.disponible && (
       <span
         data-reveal
-        class="mb-10 inline-flex items-center gap-2 text-[13px] text-[var(--muted)]"
+        class="mb-10 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[13px] text-[var(--muted)]"
       >
         <span class="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
         Disponible para nuevos proyectos
+        <span aria-hidden="true">·</span>
+        {site.experiencia}
       </span>
     )
   }
