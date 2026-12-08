@@ -80,7 +80,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "SetLift",
     resumen:
-      "App de gimnasio para planificar y registrar entrenamientos, pensada para usarse en mitad del entreno.",
+      "App de gimnasio para planificar y registrar entrenamientos, pensada para ser clara, cómoda y completa a la hora de apuntar en mitad del entreno.",
     parrafos: [
       "Las rutinas pueden ser semanales o en rotación y cada ejercicio se configura al detalle: series por rango, fijas o al fallo, esfuerzo (RPE o RIR), descanso, técnica e incremento de peso.",
       "Al entrenar, cada serie se apunta con un toque, con temporizador de descanso, material usado, lastre, tiempo en isométricos o datos de cardio, y la app sugiere cuándo subir el peso según las últimas series.",
