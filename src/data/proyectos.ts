@@ -60,11 +60,11 @@ export const proyectos: Proyecto[] = [
     descripcion:
       "Proyecto profesional. Consola central desde la que se administra la telefonía de todas las aplicaciones de la empresa: números, líneas, recorrido de las llamadas, WhatsApp y costes.",
     detalle: [
-      "Cubre todo el ciclo de una línea: compra de números geográficos o comerciales, con envío automático de la documentación legal y aviso cuando un justificante va a caducar, asignación a cada aplicación, operadores con su estado de conexión, y liberación con un control que impide soltar un número que siga en uso. Todo se lee en directo del operador de telefonía y de Meta.",
+      "Trabaja sobre Telnyx, el proveedor de telefonía, y cubre todo el ciclo de una línea: compra de números geográficos o comerciales, con envío automático de la documentación legal y aviso cuando un justificante va a caducar, asignación a cada aplicación, operadores con su estado de conexión, y liberación con un control que impide soltar un número que siga en uso. Todo se lee en directo de Telnyx y de Meta.",
       "En WhatsApp gestiona las cuentas de Meta Business, las plantillas con su revisión y la calidad de cada número. En costes, analiza cada llamada y mensaje por línea, país o motivo, con la calidad del audio, el uso por aplicación y las líneas candidatas a liberar, y lleva la facturación: saldo, recarga automática, alertas y facturas.",
       "Incluye el editor visual de flujos de llamada para todas las aplicaciones: se dibuja el recorrido de cada llamada con plantillas de inicio, reglas por horario, fechas y tipo de cliente, grupos que suenan a la vez o por turnos, música de espera, buzón, desvíos a un teléfono, a un operador o a un bot, y mensajes grabados con el micrófono o generados a partir de texto. No deja activar un flujo incompleto. Todos los cambios quedan en un historial auditable.",
     ],
-    tags: ["React", "TypeScript", "React Flow", "PWA"],
+    tags: ["React", "TypeScript", "Telnyx", "React Flow", "PWA"],
     url: "",
   },
   {
