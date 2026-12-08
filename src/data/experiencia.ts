@@ -65,7 +65,7 @@ export const experiencia: Puesto[] = [
     puesto: "Desarrollador web",
     empresa: "DigaliX Solutions",
     descripcion:
-      "Herramientas internas, como los sistemas de control de actividades con simuladores, y el backoffice a medida de un juego interactivo del Casino de Barcelona, en el que seguí hasta su entrega.",
+      "Herramientas internas, como los sistemas de control de actividades con simuladores de carreras, y el backoffice a medida de un juego interactivo del Casino de Barcelona, en el que seguí hasta su entrega.",
     tags: ["Angular", "Node.js", "MySQL"],
   },
 ];
