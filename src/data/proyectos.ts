@@ -16,7 +16,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2024 – hoy",
     titulo: "NTC DMS",
     descripcion:
-      "Sistema de gestión de un taller mecánico, en uso diario. La página de inicio reúne la caja, las horas y los coches dentro, con fichaje por QR y cronómetro por reparación. Incluye estadísticas, un chatbot con IA que responde con tablas y gráficos, y la gestión de clientes, vehículos y órdenes de reparación.",
+      "Sistema con el que un taller mecánico lleva su día a día. Los mecánicos fichan y cronometran cada reparación desde el móvil, la página de inicio muestra el estado del taller de un vistazo y un chatbot con IA responde a cualquier pregunta sobre el negocio.",
     detalle: [
       "La página de inicio reúne de un vistazo caja, horas trabajadas, productividad y coches dentro, cada dato con su gráfica, quién está fichado en ese momento y avisos de lo urgente, como un coche listo sin recoger o un trabajo que se pasa de horas.",
       "Los mecánicos fichan con un QR desde el móvil y cronometran cada reparación, lo que da las horas reales de cada trabajo. El panel lleva también la jornada del equipo y la caja con sus movimientos.",
@@ -30,7 +30,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Call center con IA en tiempo real",
     descripcion:
-      "Proyecto profesional. Call center en el navegador, con teléfono, WhatsApp, SMS y correo. Durante la llamada la IA transcribe y clasifica la conversación, y al colgar audita la calidad regla por regla. Las campañas, con su guion y sus normas, se generan con IA a partir de un argumentario.",
+      "Proyecto profesional. Call center en el navegador con IA dentro de cada llamada. Mientras el operador habla, la IA transcribe y clasifica la conversación, y al colgar audita la calidad regla por regla. Las campañas se montan a partir de un argumentario, con el guion generado por IA.",
     detalle: [
       "Durante la llamada, el operador tiene delante la ficha del cliente, el guion y la transcripción en directo. La IA va clasificando la llamada (su motivo y su resultado, entre otros datos) para que el operador solo tenga que confirmarlo, y desde la misma pantalla se agenda una cita, se consulta a un compañero o se transfiere la llamada a otra persona o grupo.",
       "Al colgar, la IA audita la calidad: repasa una a una las normas de la campaña, indica cuáles se han cumplido y cuáles no, con la frase de la conversación que lo demuestra y una sugerencia de mejora, y pone una nota sobre 100 a cada llamada, a cada operador y también al bot.",
@@ -45,7 +45,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Llamadas automáticas con agente de voz",
     descripcion:
-      "Proyecto profesional, en producción. Lanza tandas de llamadas hechas por un agente de voz con IA a partir de un Excel de teléfonos. Se siguen en directo y de cada llamada quedan la grabación, la transcripción y un resumen. Sus bots también toman recados de las llamadas que les desvía el call center.",
+      "Proyecto profesional, en producción. Un agente de voz con IA hace una lista de llamadas de principio a fin. Se suben los teléfonos, se eligen la voz y el horario y la tanda se sigue en directo. De cada llamada quedan la grabación, la transcripción y un resumen.",
     detalle: [
       "Importa los números desde CSV o Excel, con detección de duplicados, y permite elegir la voz, la línea, el horario, las llamadas simultáneas y los reintentos, o programar la tanda.",
       "La tanda se sigue en directo y se puede pausar, reanudar o parar. De cada llamada guarda el resultado, la grabación, la transcripción y un resumen generado por IA.",
@@ -58,7 +58,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "Consola de líneas telefónicas",
     descripcion:
-      "Proyecto profesional. Consola central de la telefonía de la empresa para todas sus aplicaciones. Cubre la compra y asignación de números, las plantillas de WhatsApp con Meta, el coste de cada llamada y mensaje, y un editor visual que define el recorrido de las llamadas.",
+      "Proyecto profesional. Consola desde la que se gestiona la telefonía de todas las aplicaciones de la empresa. Aquí se compran y reparten los números, se diseña el recorrido de cada llamada en un editor visual y se controla el coste de cada llamada y mensaje.",
     detalle: [
       "Cubre todo el ciclo de una línea: compra de números geográficos o comerciales, con envío automático de la documentación legal y aviso cuando un justificante va a caducar, asignación a cada aplicación, operadores con su estado de conexión, y liberación con un control que impide soltar un número que siga en uso. Todo se lee en directo del operador de telefonía y de Meta.",
       "En WhatsApp gestiona las cuentas de Meta Business, las plantillas con su revisión y la calidad de cada número. En costes, analiza cada llamada y mensaje por línea, país o motivo, con la calidad del audio, el uso por aplicación y las líneas candidatas a liberar, y lleva la facturación: saldo, recarga automática, alertas y facturas.",
@@ -84,7 +84,7 @@ export const proyectos: Proyecto[] = [
     periodo: "2026",
     titulo: "SetLift",
     descripcion:
-      "App de gimnasio pensada para ser clara, cómoda y completa al apuntar en mitad del entreno. Rutinas semanales o en rotación, series con un toque, técnica, material y esfuerzo por serie, y sugerencia de peso. Guarda récords y progreso, y funciona sin conexión.",
+      "App de gimnasio pensada para ser clara, cómoda y completa al apuntar en mitad del entreno. Cada serie se registra con un toque, con su descanso, su técnica y su material, y la app sugiere el peso según la sesión anterior. Funciona sin conexión y guarda todo el progreso.",
     detalle: [
       "Las rutinas pueden ser semanales o en rotación y cada ejercicio se configura al detalle: series por rango, fijas o al fallo, esfuerzo (RPE o RIR), descanso, técnica e incremento de peso.",
       "Al entrenar, cada serie se apunta con un toque, con temporizador de descanso, material usado, lastre, tiempo en isométricos o datos de cardio, y la app sugiere cuándo subir el peso según las últimas series.",
