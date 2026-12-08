@@ -9,9 +9,9 @@ export const site = {
   // Frase del hero (se parte en dos: la primera en gris, el resto en negro).
   claimLead: "Ingeniero de software full-stack.",
   claimMain:
-    "Construyo productos web y automatizaciones con IA, con código {limpio} y sostenible.",
+    "Construyo productos web y automatizaciones con IA, de la idea a {producción}.",
   descripcion:
-    "Marc Marqués, ingeniero de software full-stack. Desarrollo web de principio a fin y automatizaciones con IA, con foco en código limpio y sostenible.",
+    "Marc Marqués, ingeniero de software full-stack en Barcelona. Productos web y automatizaciones con IA, de la idea a producción.",
   disponible: true,
   email: "hola@marcmarques.com",
   redes: {

@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/Hero.astro";
 import Sobre from "../components/Sobre.astro";
+import Experiencia from "../components/Experiencia.astro";
 import Stack from "../components/Stack.astro";
 import Proyectos from "../components/Proyectos.astro";
 import Footer from "../components/Footer.astro";
@@ -13,8 +14,10 @@ import Footer from "../components/Footer.astro";
   <main id="contenido">
     <Hero />
     <Sobre />
-    <Stack />
+    {/* Sección de experiencia desactivada: descomenta para mostrarla. */}
+    {/* <Experiencia /> */}
     <Proyectos />
+    <Stack />
   </main>
   <Footer />
 </Base>
