@@ -16,7 +16,7 @@ const {
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL("/og.png", Astro.site);
+const ogImage = new URL(idioma === idiomaPorDefecto ? "/og.png" : `/og-${idioma}.png`, Astro.site);
 ---
 
 <!doctype html>
