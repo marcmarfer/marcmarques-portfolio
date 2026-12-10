@@ -93,11 +93,4 @@ export const ui = {
     ca: "Tens un projecte en ment o vols saludar?",
   },
   hoy: { es: "hoy", en: "present", ca: "avui" },
-  introVideo: {
-    es: "Vídeo de presentación: Marc Marqués, ingeniero de software full-stack, y sus proyectos NTC DMS, Kurious y SetLift.",
-    en: "Intro video: Marc Marqués, full-stack software engineer, and his projects NTC DMS, Kurious and SetLift.",
-    ca: "Vídeo de presentació: Marc Marqués, enginyer de programari full-stack, i els seus projectes NTC DMS, Kurious i SetLift.",
-  },
-  pausarVideo: { es: "Pausar el vídeo", en: "Pause the video", ca: "Posa en pausa el vídeo" },
-  reproducirVideo: { es: "Reproducir el vídeo", en: "Play the video", ca: "Reprodueix el vídeo" },
 } satisfies Record<string, T>;

@@ -18,7 +18,6 @@ const palabras: Palabra[] = [
   ),
 ];
 
-const videoBase = "/video/intro";
 ---
 
 <section class="mx-auto max-w-[1180px] px-6 pt-28 pb-32 text-center sm:px-10 sm:pt-32 sm:pb-40">
@@ -51,42 +50,10 @@ const videoBase = "/video/intro";
     }
   </h1>
 
-  <figure data-reveal="2" class="intro mx-auto mt-14 max-w-[880px] sm:mt-16">
-    <div class="relative overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)]">
-      <video
-        id="intro-video"
-        class="block aspect-video w-full"
-        muted
-        loop
-        playsinline
-        preload="none"
-        poster={`${videoBase}-light.webp`}
-        data-base={videoBase}
-        aria-label={ui.introVideo[idioma]}
-      ></video>
-      <button
-        id="intro-toggle"
-        type="button"
-        class="absolute right-3 bottom-3 grid h-8 w-8 place-items-center rounded-full border border-[var(--line)] bg-[var(--bg)]/85 text-[var(--ink-soft)] backdrop-blur transition-colors duration-150 hover:text-[var(--ink)]"
-        aria-label={ui.pausarVideo[idioma]}
-        data-pause={ui.pausarVideo[idioma]}
-        data-play={ui.reproducirVideo[idioma]}
-      >
-        <svg class="icon-pause h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <rect x="6" y="5" width="4" height="14" rx="1"></rect>
-          <rect x="14" y="5" width="4" height="14" rx="1"></rect>
-        </svg>
-        <svg class="icon-play h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"></path>
-        </svg>
-      </button>
-    </div>
-  </figure>
-
   <a
     href="#proyectos"
-    data-reveal="3"
-    class="mt-14 inline-flex flex-col items-center gap-2.5 text-[13px] tracking-[0.04em] text-[var(--muted)] transition-colors hover:text-[var(--ink)]"
+    data-reveal="2"
+    class="mt-16 inline-flex flex-col items-center gap-2.5 text-[13px] tracking-[0.04em] text-[var(--muted)] transition-colors hover:text-[var(--ink)]"
   >
     {ui.verProyectos[idioma]}
     <svg
@@ -105,59 +72,3 @@ const videoBase = "/video/intro";
     </svg>
   </a>
 </section>
-
-<style>
-  #intro-toggle .icon-play,
-  #intro-toggle[data-paused] .icon-pause {
-    display: none;
-  }
-  #intro-toggle[data-paused] .icon-play {
-    display: block;
-  }
-</style>
-
-<script is:inline>
-  (() => {
-    const video = document.getElementById("intro-video");
-    const toggle = document.getElementById("intro-toggle");
-    if (!video || !toggle) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const root = document.documentElement;
-    const theme = () => (root.classList.contains("dark") ? "dark" : "light");
-
-    const setPaused = (paused) => {
-      toggle.toggleAttribute("data-paused", paused);
-      toggle.setAttribute("aria-label", paused ? toggle.dataset.play : toggle.dataset.pause);
-    };
-
-    const load = () => {
-      const base = `${video.dataset.base}-${theme()}`;
-      const keepPlaying = !toggle.hasAttribute("data-paused");
-      video.poster = `${base}.webp`;
-      video.src = `${base}.mp4`;
-      if (keepPlaying) video.play().catch(() => setPaused(true));
-    };
-
-    setPaused(reduce.matches);
-    if (reduce.matches) {
-      video.poster = `${video.dataset.base}-${theme()}.webp`;
-    } else {
-      load();
-    }
-
-    new MutationObserver(() => {
-      if (video.src) load();
-      else video.poster = `${video.dataset.base}-${theme()}.webp`;
-    }).observe(root, { attributes: true, attributeFilter: ["class"] });
-
-    toggle.addEventListener("click", () => {
-      if (!video.src) load();
-      if (video.paused) {
-        video.play().then(() => setPaused(false)).catch(() => setPaused(true));
-      } else {
-        video.pause();
-        setPaused(true);
-      }
-    });
-  })();
-</script>
