@@ -11,8 +11,18 @@
   /* Curvas: las de serie de CSS son flojas. Estas dan un frenado más suave. */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
   /* Todas las utilidades transition-* de Tailwind heredan esta curva */
   --default-transition-timing-function: var(--ease-out);
+}
+
+/* ---- Tokens de movimiento: tres duraciones para toda la web ---- */
+:root {
+  --motion-quick: 180ms;
+  --motion-standard: 500ms;
+  --motion-slow: 800ms;
+  --stagger: 70ms;
+  interpolate-size: allow-keywords;
 }
 
 /* ---- Tokens de color: minimalismo editorial, casi monocromo ---- */
@@ -167,14 +177,71 @@
   /* Aparición al hacer scroll — solo si hay JS (si no, el contenido se ve igual) */
   .js [data-reveal] {
     opacity: 0;
-    transform: translateY(10px);
-    transition: opacity 0.55s var(--ease-out),
-      transform 0.55s var(--ease-out);
+    transform: translateY(14px) scale(0.98);
+    transition: opacity var(--motion-standard) var(--ease-out),
+      transform var(--motion-slow) var(--ease-out);
     transition-delay: var(--reveal-delay, 0ms);
   }
   .js [data-reveal].is-revealed {
     opacity: 1;
     transform: none;
+  }
+
+  /* Titular de la portada: entra palabra a palabra al cargar */
+  .js h1 .word {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(0.28em);
+    animation: word-in var(--motion-slow) var(--ease-out) forwards;
+    animation-delay: calc(120ms + var(--w) * 35ms);
+  }
+  .js h1 .word em {
+    display: inline-block;
+    animation: word-focus var(--motion-slow) var(--ease-out) backwards;
+    animation-delay: calc(260ms + var(--w) * 35ms);
+  }
+  @keyframes word-in {
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes word-focus {
+    from {
+      filter: blur(6px);
+    }
+  }
+
+  /* «Ver más» de los proyectos: se despliega en vez de aparecer de golpe */
+  .proyecto-detalle::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    opacity: 0;
+    transition: block-size var(--motion-standard) var(--ease-out),
+      opacity var(--motion-standard) var(--ease-out),
+      content-visibility var(--motion-standard) allow-discrete;
+  }
+  .proyecto-detalle[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+
+  /* Cambio de tema: el color nuevo se abre en círculo desde el botón */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+  ::view-transition-new(root) {
+    animation: theme-reveal var(--motion-slow) var(--ease-in-out);
+  }
+  @keyframes theme-reveal {
+    from {
+      clip-path: circle(0 at var(--vt-x, 100%) var(--vt-y, 0%));
+    }
+    to {
+      clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 100%) var(--vt-y, 0%));
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -183,8 +250,16 @@
       animation: none !important;
     }
     .js [data-reveal] {
+      transform: none;
+      transition: opacity 0.25s linear;
+    }
+    .js h1 .word,
+    .js h1 .word em {
+      animation: none;
       opacity: 1;
       transform: none;
+    }
+    .proyecto-detalle::details-content {
       transition: none;
     }
     html {

@@ -121,7 +121,7 @@ const ogImage = new URL(idioma === idiomaPorDefecto ? "/og.png" : `/og-${idioma}
               const el = entry.target;
               const step = Number(el.dataset.reveal) || 0;
               if (step) {
-                el.style.setProperty("--reveal-delay", step * 60 + "ms");
+                el.style.setProperty("--reveal-delay", Math.min(step, 6) * 70 + "ms");
               }
               el.classList.add("is-revealed");
               io.unobserve(el);
