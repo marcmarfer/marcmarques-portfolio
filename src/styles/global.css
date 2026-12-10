@@ -226,22 +226,29 @@
     opacity: 1;
   }
 
-  /* Cambio de tema: el color nuevo se abre en círculo desde el botón */
+  /* Cambio de tema: barrido diagonal con borde difuminado */
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation: none;
     mix-blend-mode: normal;
   }
   ::view-transition-new(root) {
-    animation: theme-reveal var(--motion-slow) var(--ease-in-out);
+    -webkit-mask-image: linear-gradient(to bottom left, #000 calc(var(--wipe) - 35%), transparent var(--wipe));
+    mask-image: linear-gradient(to bottom left, #000 calc(var(--wipe) - 35%), transparent var(--wipe));
+    animation: theme-wipe 1100ms cubic-bezier(0.3, 0, 0.15, 1) both;
   }
-  @keyframes theme-reveal {
+  @keyframes theme-wipe {
     from {
-      clip-path: circle(0 at var(--vt-x, 100%) var(--vt-y, 0%));
+      --wipe: 0%;
     }
     to {
-      clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 100%) var(--vt-y, 0%));
+      --wipe: 135%;
     }
+  }
+  .theme-switching *,
+  .theme-switching *::before,
+  .theme-switching *::after {
+    transition: none !important;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -266,4 +273,10 @@
       scroll-behavior: auto;
     }
   }
+}
+
+@property --wipe {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 0%;
 }

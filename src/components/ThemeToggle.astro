@@ -58,14 +58,9 @@ const idioma = idiomaDeUrl(Astro.url);
         apply();
         return;
       }
-      const r = btn.getBoundingClientRect();
-      const x = r.left + r.width / 2;
-      const y = r.top + r.height / 2;
-      const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-      root.style.setProperty("--vt-x", x + "px");
-      root.style.setProperty("--vt-y", y + "px");
-      root.style.setProperty("--vt-r", radius + "px");
-      document.startViewTransition(apply);
+      root.classList.add("theme-switching");
+      const transition = document.startViewTransition(apply);
+      transition.finished.finally(() => root.classList.remove("theme-switching"));
     });
   })();
 </script>
