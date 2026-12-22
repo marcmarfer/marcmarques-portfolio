@@ -49,6 +49,34 @@ export const proyectos: Proyecto[] = [
   },
   {
     periodo: "2026",
+    titulo: "GeoRecon",
+    descripcion: {
+      es: "Juego de geolocalización para aprender a reconocer lugares. Ves una vista de calle, colocas tu pin y una IA analiza el mismo sitio sin saber la respuesta. Después descubres qué pistas acertaron, cuáles engañaron y cuáles se te pasaron.",
+      en: "Geolocation game for learning to recognise places. You see a street view, place your pin and an AI analyses the same spot without knowing the answer. Then you find out which clues were right, which were misleading and which you missed.",
+      ca: "Joc de geolocalització per aprendre a reconèixer llocs. Veus una vista de carrer, col·loques el teu pin i una IA analitza el mateix lloc sense saber la resposta. Després descobreixes quines pistes van encertar, quines van enganyar i quines et van passar per alt.",
+    },
+    detalle: [
+      {
+        es: "La IA señala cada pista en la foto y explica su razonamiento antes de conocer el sitio real. El veredicto llega después y convierte cada pista en una lección que se puede guardar para repasarla.",
+        en: "The AI marks each clue on the photo and explains its reasoning before the real place is known. The verdict comes afterwards and turns each clue into a lesson that can be saved to review later.",
+        ca: "La IA assenyala cada pista a la foto i explica el seu raonament abans de conèixer el lloc real. El veredicte arriba després i converteix cada pista en una lliçó que es pot desar per repassar-la.",
+      },
+      {
+        es: "Las zonas del mapa no las dibuja la IA. Ella nombra lugares y condiciones, como el relieve, y la forma se calcula con datos geográficos reales.",
+        en: "The AI does not draw the areas on the map. It names places and conditions, such as terrain, and the shape is worked out from real geographic data.",
+        ca: "Les zones del mapa no les dibuixa la IA. Ella anomena llocs i condicions, com el relleu, i la forma es calcula amb dades geogràfiques reals.",
+      },
+      {
+        es: "También permite crear mapas propios, compartirlos por enlace y jugar duelos contra la IA. Está en español e inglés y tiene demos para probarlo sin cuenta.",
+        en: "It also lets you create your own maps, share them by link and play duels against the AI. It is available in Spanish and English, with demos to try without an account.",
+        ca: "També permet crear mapes propis, compartir-los per enllaç i jugar duels contra la IA. Està en castellà i anglès i té demos per provar-lo sense compte.",
+      },
+    ],
+    tags: ["Next.js", "Claude", "Supabase", "Three.js"],
+    url: "https://app.georecon.es",
+  },
+  {
+    periodo: "2026",
     titulo: "Kurious",
     descripcion: {
       es: "App para planificar viajes en grupo sobre un mapa compartido. Cada persona propone ideas, el grupo las vota y las mejores se organizan en las etapas del viaje.",
